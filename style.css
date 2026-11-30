@@ -1,0 +1,31 @@
+body
+{
+	text-align: center;
+	font-family: sans-serif;
+	background-color: #14101F;
+}
+
+table
+{
+	width: 100%;
+}
+
+section
+{
+	text-align: left;
+}
+
+p, td, ol
+{
+	color: #A79FC4;
+}
+
+h1, h2, h3, h4, h5, h6, i, b, #table_h
+{
+	color: #F5F3FF;
+}
+
+ a, button
+ {
+ 	color: #F472B6;
+ }
