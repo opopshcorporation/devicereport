@@ -1,1 +1,17 @@
-ErrorDocument 404 http://127.0.0.1/404.php
+AddDefaultCharset UTF-8
+
+Options -Indexes
+
+<FilesMatch "\.(sql|log|bak|old|git)$">
+    Require all denied
+</FilesMatch>
+RedirectMatch 404 /\.git
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always unset X-Powered-By
+</IfModule>
+
+ErrorDocument 404 /404.php
